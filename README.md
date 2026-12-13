@@ -1,3 +1,5 @@
+![Bannière de 🧠 T9 Autocorrect AI — Extension Google Chrome & Userscript](docs/banniere.png)
+
 # 🧠 T9 Autocorrect AI — Extension Google Chrome & Userscript
 
 [![Version](https://img.shields.io/badge/version-3.0.0%20(Chrome%20Extension%20MV3)-blue.svg)](manifest.json)
